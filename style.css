@@ -1,0 +1,1292 @@
+
+/* =====================================================
+   UNDANGAN 40 HARI BAPAK SAIAN
+   ISLAMIC EMERALD & GOLD
+   CLEAN STABLE STYLESHEET
+   ===================================================== */
+
+
+/* =====================================================
+   01. ROOT & RESET
+   ===================================================== */
+
+:root {
+  --forest: #073d2c;
+  --forest-dark: #03291e;
+  --forest-light: #14523a;
+
+  --gold: #bd9144;
+  --gold-light: #f0d69a;
+  --gold-dark: #80591f;
+
+  --paper: #f8f0df;
+  --paper-light: #fffaf0;
+
+  --ink: #183b2b;
+  --muted: #687568;
+
+  --serif: "Cormorant Garamond", serif;
+  --sans: "DM Sans", sans-serif;
+  --arabic: "Amiri", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #e5e8df;
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+img {
+  max-width: 100%;
+}
+
+
+/* =====================================================
+   02. MAIN PAGE
+   ===================================================== */
+
+.page-shell {
+  width: 100%;
+  max-width: 520px;
+  min-height: 100vh;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--paper);
+  box-shadow: 0 10px 45px #10291f20;
+}
+
+
+/* =====================================================
+   03. FLORAL ELEMENTS
+   ===================================================== */
+
+.floral {
+  position: absolute;
+  z-index: 3;
+  display: block;
+  width: 105px;
+  height: auto;
+  max-width: 35%;
+  pointer-events: none;
+  user-select: none;
+}
+
+.corner-tl {
+  top: 0;
+  left: 0;
+}
+
+.corner-tr {
+  top: 0;
+  right: 0;
+  transform: scaleX(-1);
+}
+
+.corner-bl {
+  bottom: 0;
+  left: 0;
+  transform: scaleY(-1);
+}
+
+.corner-br {
+  bottom: 0;
+  right: 0;
+  transform: scale(-1, -1);
+}
+
+.cover .floral {
+  width: 142px;
+  max-width: 39%;
+}
+
+.flower-tl {
+  top: 0;
+  left: 0;
+}
+
+.flower-tr {
+  top: 0;
+  right: 0;
+  transform: scaleX(-1);
+}
+
+.flower-bl {
+  bottom: 0;
+  left: 0;
+  transform: scaleY(-1);
+}
+
+.flower-br {
+  bottom: 0;
+  right: 0;
+  transform: scale(-1, -1);
+}
+
+
+/* =====================================================
+   04. COVER / HALAMAN PERTAMA
+   ===================================================== */
+
+.cover {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 760px;
+  min-height: 100svh;
+
+  padding: 25px 18px 30px;
+  overflow: hidden;
+
+  text-align: center;
+  color: var(--paper);
+
+  background:
+    url("assets/emerald-islamic-background.png")
+    center center / cover no-repeat;
+
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.cover::before {
+  display: none;
+  content: none;
+}
+
+.cover-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+
+  background: linear-gradient(
+    180deg,
+    rgba(2, 30, 21, .12),
+    rgba(2, 30, 21, .28),
+    rgba(2, 30, 21, .18)
+  );
+}
+
+.cover-content {
+  position: relative;
+  z-index: 4;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+}
+
+.crescent {
+  width: 29px;
+  height: 29px;
+  margin: 0 auto 10px;
+
+  border-radius: 50%;
+  transform: rotate(-25deg);
+  box-shadow: -9px 4px 0 var(--gold-light);
+}
+
+.bismillah {
+  margin: 0 0 3px;
+  color: var(--gold-light);
+  font: 400 27px/1.4 var(--arabic);
+  text-shadow: 0 2px 10px #0006;
+}
+
+.cover-heading {
+  margin: 0;
+  color: #fff8e9;
+  font: 700 15px/1.3 var(--serif);
+  letter-spacing: 2px;
+}
+
+.cover-subheading {
+  margin: 2px 0 0;
+  color: #e7d9b8;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+
+/* =====================================================
+   05. FOTO MEMORIAL
+   ===================================================== */
+
+.memorial-art {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+.memorial-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  object-fit: contain;
+  object-position: center;
+
+  border: none;
+  border-radius: 0;
+  outline: none;
+  box-shadow: none;
+}
+
+.cover-memorial {
+  width: 170px;
+  max-width: 68%;
+  margin: 0 auto -5px;
+}
+
+.cover-memorial img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.cover-name {
+  margin: 0;
+  color: #f7d78f;
+  font: 600 47px/1 var(--serif);
+  text-shadow: 0 3px 15px #0007;
+}
+
+
+/* =====================================================
+   06. GOLD DIVIDER
+   ===================================================== */
+
+.gold-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin: 7px auto;
+}
+
+.gold-divider::before,
+.gold-divider::after {
+  content: "";
+  width: 43px;
+  height: 1px;
+  background: var(--gold-light);
+}
+
+.gold-divider span {
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--gold-light);
+  transform: rotate(45deg);
+}
+
+
+/* =====================================================
+   07. NAMA TAMU
+   ===================================================== */
+
+.guest-invitation {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 100%;
+  max-width: 310px;
+
+  margin: 3px auto 10px;
+  padding: 7px 12px;
+
+  text-align: center;
+
+  border-top: 1px solid var(--gold-light);
+  border-bottom: 1px solid var(--gold-light);
+}
+
+.guest-label {
+  margin: 0 0 3px;
+  color: #e8d8b5;
+  font: 500 12px var(--serif);
+  letter-spacing: 1.5px;
+}
+
+.guest-name {
+  width: 100%;
+  margin: 0;
+
+  color: var(--gold-light);
+  font: 700 25px/1.15 var(--serif);
+
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.guest-message {
+  max-width: 285px;
+  margin: 5px auto 0;
+
+  color: #f5edda;
+  font: 400 13px/1.3 var(--serif);
+  text-align: center;
+}
+
+
+/* =====================================================
+   08. BUTTON BUKA UNDANGAN
+   ===================================================== */
+
+.open-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+
+  min-width: 220px;
+  margin: 0 auto;
+  padding: 10px 22px;
+
+  border: 2px solid #e6c17c;
+  border-radius: 35px;
+
+  background: linear-gradient(
+    135deg,
+    #f0d69a,
+    #bd9144
+  );
+
+  color: #173626;
+  font: 700 16px var(--serif);
+
+  cursor: pointer;
+
+  box-shadow:
+    0 5px 18px #0005,
+    inset 0 1px 2px #fff9;
+
+  transition: .25s ease;
+}
+
+.open-button:hover {
+  transform: translateY(-2px);
+  background: #f5dfac;
+}
+
+.open-button:disabled {
+  opacity: .7;
+  cursor: default;
+}
+
+.arrow {
+  font-size: 21px;
+}
+
+
+/* =====================================================
+   09. GENERAL SECTION
+   ===================================================== */
+
+.section {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  padding: 34px 22px;
+
+  overflow: hidden;
+  text-align: center;
+}
+
+.section-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  margin: 4px 0 11px;
+  font: 600 32px/1.05 var(--serif);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font: 700 9px/1.8 var(--sans);
+  letter-spacing: 2px;
+}
+
+.body-copy {
+  max-width: 385px;
+  margin: 0 auto;
+
+  color: #394a3e;
+  font: 500 15px/1.4 var(--serif);
+}
+
+
+/* =====================================================
+   10. ORNAMENT DIVIDER
+   ===================================================== */
+
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  margin: 12px auto;
+
+  color: var(--gold-dark);
+}
+
+.ornament-divider::before,
+.ornament-divider::after {
+  content: "";
+  width: 46px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.ornament-divider span {
+  font-size: 15px;
+}
+
+
+/* =====================================================
+   11. INTRO / SAMBUTAN
+   ===================================================== */
+
+.intro {
+  background:
+    linear-gradient(
+      rgba(248, 240, 223, .88),
+      rgba(248, 240, 223, .88)
+    ),
+    url("assets/emerald-islamic-background.png")
+    center / cover no-repeat;
+
+  border-top: 3px solid var(--gold);
+  border-bottom: 3px solid var(--gold);
+}
+
+.intro::after,
+.event::after,
+.prayer::after {
+  content: "";
+
+  position: absolute;
+  inset: 7px;
+  z-index: 1;
+
+  border: 1px solid #c5a05d;
+  border-radius: 12px;
+
+  pointer-events: none;
+}
+
+.arabic-small {
+  margin: 0 0 4px;
+  color: var(--forest);
+  font: 400 25px/1.7 var(--arabic);
+}
+
+.intro .eyebrow {
+  color: #98702f;
+  font-size: 8px;
+  letter-spacing: 1.2px;
+}
+
+.intro h2 {
+  color: var(--forest);
+  font-size: 32px;
+  font-style: italic;
+}
+
+.closing-greeting {
+  max-width: 370px;
+  margin: 13px auto 0;
+
+  color: #314a38;
+  font: italic 17px/1.35 var(--serif);
+}
+
+
+/* =====================================================
+   12. MEMORY / DALAM KENANGAN
+   ===================================================== */
+
+.memory {
+  color: var(--paper);
+
+  background:
+    linear-gradient(
+      rgba(3, 41, 30, .38),
+      rgba(3, 41, 30, .38)
+    ),
+    url("assets/emerald-islamic-background.png")
+    center / cover no-repeat;
+
+  border-bottom: 3px solid var(--gold);
+}
+
+.memory .eyebrow {
+  color: var(--gold-light);
+}
+
+.memory h2 {
+  color: #f3d9a4;
+  font-size: 34px;
+  font-style: italic;
+}
+
+.memory-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  width: 100%;
+  max-width: 430px;
+  margin: 8px auto 0;
+}
+
+.memory-memorial {
+  flex: 0 0 155px;
+  width: 155px;
+}
+
+.memory-copy {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.memory-copy h3 {
+  margin: 0 0 8px;
+  color: var(--gold-light);
+  font: 600 32px/.95 var(--serif);
+}
+
+.memory-divider {
+  width: 65px;
+  height: 1px;
+  margin-bottom: 10px;
+  background: var(--gold);
+}
+
+.memory-copy p {
+  margin: 0;
+  color: #f1ebdc;
+  font: 500 14px/1.4 var(--serif);
+}
+
+
+/* =====================================================
+   13. EVENT / INFORMASI ACARA
+   Tanggal, waktu, lokasi tanpa kotak border
+   ===================================================== */
+
+.event {
+  position: relative;
+  isolation: isolate;
+
+  padding: 30px 22px 28px;
+
+  background:
+    linear-gradient(
+      rgba(248, 240, 223, .92),
+      rgba(248, 240, 223, .92)
+    ),
+    url("assets/emerald-islamic-background.png")
+    center / cover no-repeat;
+
+  border-bottom: 2px solid var(--gold);
+}
+
+.event .section-content {
+  max-width: 350px;
+}
+
+.event .eyebrow {
+  color: #98702f;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+
+.event h2 {
+  margin: 4px 0 8px;
+  color: var(--forest);
+  font: 600 30px/1.05 var(--serif);
+}
+
+.event .ornament-divider {
+  margin: 10px auto 20px;
+}
+
+/* Tiga kolom informasi */
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 8px;
+
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Tidak ada kotak pada informasi */
+
+.event-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 7px;
+
+  min-width: 0;
+  min-height: auto;
+
+  padding: 8px 3px;
+
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+
+  text-align: center;
+}
+
+.event-icon {
+  position: static;
+
+  display: grid;
+  place-items: center;
+
+  width: 30px;
+  height: 30px;
+  margin-bottom: 3px;
+
+  border: none;
+  border-radius: 0;
+
+  background: transparent;
+  color: var(--gold-dark);
+}
+
+.event-icon svg {
+  width: 23px;
+  height: 23px;
+
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.event-label {
+  display: block;
+  margin: 0;
+
+  color: #98702f;
+  font: 600 9px/1.3 var(--sans);
+  letter-spacing: .8px;
+  text-transform: uppercase;
+}
+
+.event-card strong {
+  display: block;
+
+  color: var(--forest);
+  font: 600 16px/1.25 var(--serif);
+
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.event-card small {
+  display: block;
+  margin-top: 2px;
+
+  color: #697469;
+  font: italic 11px/1.3 var(--serif);
+  text-align: center;
+}
+
+
+/* =====================================================
+   14. GOOGLE MAPS BUTTON
+   ===================================================== */
+
+.map-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  width: fit-content;
+  max-width: 100%;
+  min-height: 48px;
+
+  margin: 15px auto 0;
+  padding: 12px 23px;
+
+  border: 2px solid var(--gold-light);
+  border-radius: 40px;
+
+  background: var(--forest);
+  color: #fff5df;
+
+  text-decoration: none;
+  font: 600 15px var(--serif);
+
+  box-shadow: 0 4px 12px #0002;
+  transition: .2s ease;
+}
+
+.map-button:hover {
+  border-color: var(--gold);
+  background: var(--forest-light);
+}
+
+.map-button span {
+  color: var(--gold-light);
+}
+
+
+/* =====================================================
+   15. FAMILY / KELUARGA
+   ===================================================== */
+
+.family {
+  background:
+    linear-gradient(
+      rgba(3, 41, 30, .35),
+      rgba(3, 41, 30, .35)
+    ),
+    url("assets/emerald-islamic-background.png")
+    center / cover no-repeat;
+
+  color: var(--paper);
+  border-bottom: 3px solid var(--gold);
+}
+
+.family .eyebrow {
+  color: var(--gold-light);
+}
+
+.family h2 {
+  color: #f2d39a;
+  font-size: 29px;
+  font-style: italic;
+}
+
+.family .body-copy {
+  color: #f1ecdf;
+  font-size: 15px;
+}
+
+/* Panel keluarga */
+
+.family-signature {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+
+  width: 100%;
+  max-width: 340px;
+
+  margin: 16px auto 0;
+  padding: 14px 15px 12px;
+
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+
+  background: linear-gradient(
+    135deg,
+    #fff7e6,
+    #e9d3a5
+  );
+
+  color: var(--forest);
+  text-align: center;
+}
+
+.family-heading {
+  display: block;
+  margin: 0 0 3px;
+
+  color: #98702f;
+  font: 600 8px/1.4 var(--sans);
+  letter-spacing: 1.4px;
+}
+
+.family-signature h3 {
+  margin: 0 0 8px;
+
+  color: var(--forest);
+  font: 600 23px/1.05 var(--serif);
+}
+
+.family-group {
+  width: 100%;
+  margin: 7px 0 0;
+}
+
+.family-group h4 {
+  margin: 0 0 3px;
+
+  color: #98702f;
+  font: 700 8px/1.4 var(--sans);
+  letter-spacing: 1.2px;
+}
+
+.family-group p {
+  margin: 0;
+
+  color: #304735;
+  font: 500 13px/1.4 var(--serif);
+
+  overflow-wrap: anywhere;
+}
+
+.family-bottom {
+  width: 100%;
+  margin: 9px 0 0;
+  padding-top: 7px;
+
+  border-top: 1px solid #bd914477;
+
+  color: #98702f;
+  font: italic 12px/1.3 var(--serif);
+}
+
+
+/* =====================================================
+   16. PRAYER / DOA PENUTUP
+   ===================================================== */
+
+.prayer {
+  background:
+    linear-gradient(
+      rgba(248, 240, 223, .89),
+      rgba(248, 240, 223, .89)
+    ),
+    url("assets/emerald-islamic-background.png")
+    center / cover no-repeat;
+
+  color: var(--forest);
+}
+
+.prayer .eyebrow {
+  color: #98702f;
+}
+
+.prayer h2 {
+  color: var(--forest);
+  font-style: italic;
+}
+
+.dua-arabic {
+  max-width: 390px;
+  margin: 12px auto;
+
+  color: var(--forest);
+  font: 400 29px/1.8 var(--arabic);
+}
+
+.dua-meaning {
+  max-width: 360px;
+  margin: 0 auto;
+
+  color: #3b5140;
+  font: 500 17px/1.35 var(--serif);
+}
+
+.dua-label {
+  display: inline-block;
+
+  margin-top: 16px;
+  padding: 6px 28px;
+
+  border: 2px solid var(--gold);
+  border-radius: 30px;
+
+  color: var(--forest);
+  font: italic 600 18px var(--serif);
+}
+
+.final-thanks {
+  max-width: 350px;
+  margin: 12px auto;
+
+  color: #465448;
+  font: 500 14px/1.4 var(--serif);
+}
+
+.wasalam {
+  margin: 12px 0;
+
+  color: var(--forest);
+  font: italic 600 14px var(--serif);
+}
+
+.final-name {
+  margin: 0;
+  color: var(--forest);
+  font: 700 23px var(--serif);
+}
+
+
+/* =====================================================
+   17. ANIMASI
+   Konten tetap terlihat sebagai fallback
+   ===================================================== */
+
+@keyframes coverEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sectionReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cover-content > * {
+  animation: coverEntrance .65s ease both;
+}
+
+.cover-content > *:nth-child(1) { animation-delay: .05s; }
+.cover-content > *:nth-child(2) { animation-delay: .12s; }
+.cover-content > *:nth-child(3) { animation-delay: .19s; }
+.cover-content > *:nth-child(4) { animation-delay: .26s; }
+.cover-content > *:nth-child(5) { animation-delay: .33s; }
+.cover-content > *:nth-child(6) { animation-delay: .40s; }
+.cover-content > *:nth-child(7) { animation-delay: .47s; }
+.cover-content > *:nth-child(8) { animation-delay: .54s; }
+.cover-content > *:nth-child(9) { animation-delay: .61s; }
+
+.section.is-visible .section-content {
+  animation: sectionReveal .7s ease both;
+}
+
+.memory-memorial img {
+  transition: transform .4s ease;
+}
+
+.memory-memorial img:hover {
+  transform: scale(1.025);
+}
+
+.open-button:active,
+.map-button:active {
+  transform: scale(.98);
+}
+
+
+/* =====================================================
+   18. RESPONSIVE MOBILE
+   ===================================================== */
+
+@media (max-width: 390px) {
+
+  .cover {
+    padding: 12px 14px 20px;
+  }
+
+  .cover-content {
+    max-width: 360px;
+  }
+
+  .bismillah {
+    font-size: 24px;
+  }
+
+  .cover-heading {
+    font-size: 13px;
+  }
+
+  .cover-subheading {
+    font-size: 8px;
+  }
+
+  .cover-memorial {
+    width: 155px;
+  }
+
+  .cover-name {
+    font-size: 43px;
+  }
+
+  .guest-name {
+    font-size: 23px;
+  }
+
+  .section {
+    padding: 29px 15px;
+  }
+
+  .section .floral {
+    width: 88px;
+  }
+
+  .section h2 {
+    font-size: 29px;
+  }
+
+  .arabic-small {
+    font-size: 22px;
+  }
+
+  .intro .eyebrow {
+    font-size: 7px;
+  }
+
+  .body-copy {
+    font-size: 14px;
+  }
+
+  .closing-greeting {
+    font-size: 16px;
+  }
+
+  .memory-layout {
+    gap: 5px;
+  }
+
+  .memory-memorial {
+    flex-basis: 135px;
+    width: 135px;
+  }
+
+  .memory-copy h3 {
+    font-size: 27px;
+  }
+
+  .memory-copy p {
+    font-size: 12px;
+  }
+
+  .event {
+    padding: 27px 14px 25px;
+  }
+
+  .event-grid {
+    gap: 4px;
+  }
+
+  .event-card {
+    padding: 8px 2px;
+  }
+
+  .event-icon {
+    width: 27px;
+    height: 27px;
+  }
+
+  .event-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .event-label {
+    font-size: 8px;
+    letter-spacing: .4px;
+  }
+
+  .event-card strong {
+    font-size: 14px;
+    line-height: 1.2;
+  }
+
+  .event-card small {
+    font-size: 9px;
+  }
+
+  .map-button {
+    min-height: 46px;
+    padding: 12px 18px;
+    font-size: 14px;
+  }
+
+  .family-signature {
+    padding: 12px 12px 10px;
+  }
+
+  .family-signature h3 {
+    font-size: 21px;
+  }
+
+  .family-group p {
+    font-size: 12px;
+  }
+
+  .dua-arabic {
+    font-size: 25px;
+  }
+
+  .dua-meaning {
+    font-size: 16px;
+  }
+
+  .dua-label {
+    font-size: 16px;
+    padding: 6px 18px;
+  }
+
+  .final-name {
+    font-size: 21px;
+  }
+}
+
+
+/* =====================================================
+   19. HP SANGAT KECIL
+   ===================================================== */
+
+@media (max-width: 340px) {
+
+  .cover-name {
+    font-size: 39px;
+  }
+
+  .cover-memorial {
+    width: 140px;
+  }
+
+  .guest-message {
+    font-size: 12px;
+  }
+
+  .event-grid {
+    gap: 2px;
+  }
+
+  .event-card strong {
+    font-size: 12px;
+  }
+
+  .event-label {
+    font-size: 7px;
+  }
+
+  .memory-memorial {
+    flex-basis: 120px;
+    width: 120px;
+  }
+
+  .memory-copy h3 {
+    font-size: 24px;
+  }
+
+  .memory-copy p {
+    font-size: 11px;
+  }
+}
+
+
+/* =====================================================
+   20. DESKTOP
+   Tetap menggunakan layout undangan vertikal
+   ===================================================== */
+
+@media (min-width: 700px) {
+
+  body {
+    padding: 24px 0;
+  }
+
+  .page-shell {
+    border-radius: 4px;
+  }
+
+  .cover {
+    min-height: 850px;
+  }
+
+  .section {
+    padding: 38px 22px;
+  }
+
+}
+
+
+/* =====================================================
+   21. ACCESSIBILITY
+   ===================================================== */
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+
+}
